@@ -1,0 +1,126 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Scan PDF</string>
+
+    <!-- Accueil -->
+    <string name="scan">Scanner</string>
+    <string name="empty_title">Aucun document</string>
+    <string name="empty_hint">Appuie sur « Scanner » pour numériser ton premier document.</string>
+    <string name="no_results">Aucun résultat</string>
+    <string name="no_results_hint">Essaie un autre mot ou efface la recherche.</string>
+    <plurals name="pages">
+        <item quantity="one">%d page</item>
+        <item quantity="other">%d pages</item>
+    </plurals>
+    <string name="default_name">Scan %1$s</string>
+    <string name="merged_name">Fusion %1$s</string>
+
+    <!-- Recherche et tri -->
+    <string name="search">Rechercher</string>
+    <string name="search_hint">Rechercher un document</string>
+    <string name="clear">Effacer</string>
+    <string name="sort_newest">Trier : plus récents d\'abord</string>
+    <string name="sort_oldest">Trier : plus anciens d\'abord</string>
+    <string name="sort_name">Trier : nom (A → Z)</string>
+
+    <!-- Réduction de la taille -->
+    <string name="optimize">Réduire la taille</string>
+    <string name="optimize_title">Réduire la taille du fichier</string>
+    <string name="optimize_current">Taille actuelle : %1$s</string>
+    <string name="optimize_high">Haute qualité</string>
+    <string name="optimize_high_desc">Texte très net, réduction modérée</string>
+    <string name="optimize_balanced">Équilibrée (recommandé)</string>
+    <string name="optimize_balanced_desc">Bon compromis entre lisibilité et poids</string>
+    <string name="optimize_compact">Très compact</string>
+    <string name="optimize_compact_desc">Fichier le plus léger, qualité réduite</string>
+    <string name="optimize_note">Les pages sont recompressées en images. Une copie est créée : l\'original est conservé.</string>
+    <string name="optimize_start">Réduire</string>
+    <string name="optimizing">Optimisation…</string>
+    <string name="optimizing_page">Optimisation… page %1$d sur %2$d</string>
+    <string name="optimized_name">%1$s (optimisé)</string>
+    <string name="optimize_done">Taille réduite : %1$s → %2$s</string>
+    <string name="optimize_no_gain">Ce document est déjà léger : aucune copie créée.</string>
+
+    <!-- Onglets et carte d'identité -->
+    <string name="tab_documents">Documents</string>
+    <string name="tab_ids">Carte d\'identité</string>
+    <string name="scan_id">Scanner la carte</string>
+    <string name="empty_ids_title">Aucune carte d\'identité</string>
+    <string name="empty_ids_hint">Appuie sur « Scanner la carte » : tu scanneras le recto, puis le verso, réunis sur une seule page A4.</string>
+    <string name="id_name">Carte d\'identité %1$s</string>
+    <string name="id_recto_done_title">Recto enregistré</string>
+    <string name="id_recto_done_message">Retourne la carte et scanne maintenant le verso. Si une seule face est utile, choisis « Recto seul ».</string>
+    <string name="id_scan_back">Scanner le verso</string>
+    <string name="id_recto_only">Recto seul</string>
+    <string name="id_options_title">Créer le PDF</string>
+    <string name="id_watermark_label">Filigrane (facultatif)</string>
+    <string name="id_watermark_hint">Ex. : Dossier de location</string>
+    <string name="id_watermark_help">Un texte en diagonale sur la copie, avec la date du jour, empêche de la réutiliser frauduleusement. Laisse vide pour ne rien ajouter.</string>
+    <string name="id_create">Créer le PDF</string>
+    <string name="id_creating">Création du PDF…</string>
+    <string name="id_failed">La création du PDF a échoué</string>
+    <string name="id_scan_failed">Impossible de lire l\'image scannée</string>
+
+    <!-- À propos -->
+    <string name="about_logo_desc">Logo de l\'auteur</string>
+    <string name="about">À propos</string>
+    <string name="about_title">À propos de Scan PDF</string>
+    <string name="about_version">Version %1$s</string>
+    <string name="about_intro_title">L\'application</string>
+    <string name="about_intro">Une application simple pour scanner tes documents en PDF. Gratuite, sans publicité, sans compte et libre.</string>
+    <string name="about_privacy_title">Vie privée</string>
+    <string name="about_privacy">Aucune donnée collectée. L\'application n\'a pas accès à Internet et ne demande aucune permission. Tes documents restent sur ton téléphone et ne sortent que si tu les partages.\n\nLe scan est assuré par le scanner de documents de Google ML Kit, via les services Google Play de ton téléphone. L\'application ne contrôle pas leur politique de données.</string>
+    <string name="about_libs_title">Composants libres</string>
+    <string name="about_libs">• Google ML Kit : scan et lecture du texte\n• PdfBox-Android (Apache 2.0) : fusion de PDF\n• Jetpack Compose (Apache 2.0) : interface</string>
+    <string name="about_license_title">Licence</string>
+    <string name="about_license">Code source publié sous licence MIT. Tu peux le consulter, le copier et l\'améliorer.</string>
+    <string name="about_source">Code source</string>
+
+    <!-- Sélection multiple -->
+    <plurals name="selected_count">
+        <item quantity="one">%d sélectionné</item>
+        <item quantity="other">%d sélectionnés</item>
+    </plurals>
+    <string name="cancel_selection">Annuler la sélection</string>
+    <string name="merge">Fusionner</string>
+    <string name="merge_title">Fusionner les documents ?</string>
+    <string name="merge_message">%1$d documents seront réunis en un seul PDF, dans l\'ordre de sélection (1, 2, 3…). Les originaux sont conservés.</string>
+    <string name="merging">Fusion en cours…</string>
+    <string name="merge_failed">La fusion a échoué</string>
+    <plurals name="delete_selected_title">
+        <item quantity="one">Supprimer ce document ?</item>
+        <item quantity="other">Supprimer %d documents ?</item>
+    </plurals>
+    <string name="delete_selected_message">La sélection sera supprimée définitivement de ce téléphone.</string>
+
+    <!-- Document -->
+    <string name="back">Retour</string>
+    <string name="share">Partager</string>
+    <string name="more">Plus d\'options</string>
+    <string name="extract_text">Lire et copier le texte</string>
+    <string name="save_as">Enregistrer sous…</string>
+    <string name="rename">Renommer</string>
+    <string name="delete">Supprimer</string>
+    <string name="cancel">Annuler</string>
+    <string name="ok">OK</string>
+    <string name="copy">Copier</string>
+    <string name="close">Fermer</string>
+
+    <string name="rename_title">Renommer le document</string>
+    <string name="name_label">Nom</string>
+    <string name="delete_title">Supprimer ce document ?</string>
+    <string name="delete_message">« %1$s » sera supprimé définitivement de ce téléphone.</string>
+
+    <!-- Lecture du texte -->
+    <string name="ocr_title">Texte de « %1$s »</string>
+    <string name="ocr_starting">Préparation…</string>
+    <string name="ocr_running">Lecture du texte… page %1$d sur %2$d</string>
+    <string name="ocr_empty">Aucun texte détecté dans ce document.</string>
+    <string name="ocr_failed">La lecture du texte a échoué.</string>
+    <string name="text_copied">Texte copié</string>
+
+    <string name="saved">Document enregistré</string>
+    <string name="save_failed">Impossible d\'enregistrer le document</string>
+    <string name="scan_unavailable">Le scanner n\'est pas disponible. Vérifie que les services Google Play sont installés et à jour.</string>
+    <string name="page_description">Page %1$d</string>
+</resources>

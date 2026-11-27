@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- Feuille de papier -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M43,37 L60,37 L68,45 L68,68 Q68,71 65,71 L43,71 Q40,71 40,68 L40,40 Q40,37 43,37 Z" />
+    <!-- Coin plié -->
+    <path
+        android:fillColor="#B2DFDB"
+        android:pathData="M60,37 L68,45 L63,45 Q60,45 60,42 Z" />
+
+    <!-- Lignes de texte -->
+    <path
+        android:strokeColor="#9CC9C3"
+        android:strokeWidth="1.8"
+        android:strokeLineCap="round"
+        android:pathData="M45,46 L56,46 M45,50.5 L62,50.5 M45,62 L60,62 M45,66.5 L54,66.5" />
+
+    <!-- Halo de la ligne de scan -->
+    <path
+        android:strokeColor="#55FBBF24"
+        android:strokeWidth="6"
+        android:strokeLineCap="round"
+        android:pathData="M35,56.5 L73,56.5" />
+    <!-- Ligne de scan -->
+    <path
+        android:strokeColor="#FBBF24"
+        android:strokeWidth="2.6"
+        android:strokeLineCap="round"
+        android:pathData="M35,56.5 L73,56.5" />
+
+    <!-- Quatre coins du cadre de scan -->
+    <path
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="3.6"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:pathData="M30,42 L30,34 Q30,30 34,30 L42,30 M66,30 L74,30 Q78,30 78,34 L78,42 M30,66 L30,74 Q30,78 34,78 L42,78 M78,66 L78,74 Q78,78 74,78 L66,78" />
+</vector>

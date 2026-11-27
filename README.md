@@ -23,9 +23,12 @@ Ajoute ici 2 ou 3 captures d'écran de l'application :
 | | |
 |---|---|
 | 📷 **Scanner** | Détection automatique des bords, recadrage, filtres, plusieurs pages, import depuis la galerie |
+| 🪪 **Carte d'identité** | Onglet dédié : scan du recto puis du verso, réunis sur **une seule page A4**, avec filigrane facultatif (texte + date) contre la réutilisation frauduleuse |
 | 📚 **Tes documents** | Liste, aperçu, renommer, supprimer |
 | 🔍 **Recherche et tri** | Recherche par nom (sans tenir compte des accents), tri par date ou par nom |
 | ✅ **Sélection multiple** | Appui long sur un document, puis partage, suppression ou fusion groupés |
+| 🖼️ **Aperçus** | Miniature de la première page de chaque document dans la liste, avec la date, le nombre de pages et la taille du fichier |
+| 📉 **Réduire la taille** | Menu ⋮ d'un document → « Réduire la taille » : 3 niveaux (haute qualité, équilibrée, très compact). Une copie plus légère est créée, l'original est conservé |
 | 🔗 **Fusion de PDF** | Réunis plusieurs documents en un seul, dans l'ordre choisi. Les originaux sont conservés |
 | 🔤 **Lire le texte (OCR)** | Reconnaît le texte d'un scan pour le copier ou le partager |
 | 📤 **Partager / Enregistrer** | Feuille de partage Android, ou « Enregistrer sous… » dans le dossier de ton choix |
@@ -72,10 +75,14 @@ app/src/main/java/com/simplescan/pdf/
 ├── MainActivity.kt        Scanner, navigation, sélection, fusion, OCR, partage
 ├── DocumentStore.kt       Import, fusion, renommage, suppression, recherche et tri
 ├── TextExtractor.kt       Lecture du texte (ML Kit, modèle embarqué)
+├── PdfOptimizer.kt        Réduction de la taille (recompression JPEG, copie)
+├── ThumbnailCache.kt      Aperçus de la première page (cache mémoire)
+├── IdCardPdf.kt           Carte d'identité : recto + verso sur une page A4, filigrane
 └── ui/
     ├── HomeScreen.kt      Liste, recherche, tri, sélection multiple
     ├── DocumentScreen.kt  Aperçu et menu du document
     ├── PdfPages.kt        Affichage des pages (moteur PDF d'Android)
+    ├── PdfThumbnail.kt    Aperçu de la première page
     ├── OcrDialog.kt       Fenêtre du texte lu
     ├── Dialogs.kt         Confirmations et attente
     └── Theme.kt           Thème clair / sombre / couleurs dynamiques
@@ -107,5 +114,8 @@ Code publié sous licence [MIT](LICENSE).
 
 ## 📝 Historique
 
+- **1.4** — Aperçu de la première page dans la liste, taille des fichiers affichée, réduction de la taille des PDF.
+- **1.3** — Onglets « Documents » / « Carte d'identité » (recto + verso sur une page A4, filigrane facultatif), logo dans « À propos ».
+- **1.2** — Écran « À propos » (version, vie privée, licence, lien vers le code source).
 - **1.1** — Nouvelle icône, recherche et tri, sélection multiple, fusion de PDF, lecture du texte (OCR).
 - **1.0** — Version initiale : scan, liste, partage, renommer, supprimer.
